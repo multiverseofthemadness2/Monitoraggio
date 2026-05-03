@@ -1,0 +1,16 @@
+[
+  {
+    "id": "D001",
+    "latitudine": 45.11,
+    "longitudine": 9.88,
+    "stato": "ATTIVO",
+    "lastHeartbeat": "2025-12-10 12:30:44"
+  },
+  {
+    "id": "D002",
+    "latitudine": 45.12,
+    "longitudine": 9.90,
+    "stato": "GUASTO",
+    "lastHeartbeat": null
+  }
+]
